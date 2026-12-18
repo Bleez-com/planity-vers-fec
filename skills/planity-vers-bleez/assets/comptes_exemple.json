@@ -1,0 +1,19 @@
+{
+  "journal": "CAI",
+  "journal_libelle": "Caisse Planity",
+  "intitules": {"706": "Prestations coiffure"},
+  "ventes": {
+    "prestations": "706",
+    "produits": {"defaut": "707", "5.5": "7071"},
+    "divers": "708"
+  },
+  "tva": {"defaut": "44571", "20": "445712", "5.5": "445711"},
+  "reglements": {
+    "Espèces": "53",
+    "CB": "5115",
+    "Chèque": "5112"
+  },
+  "pourboires": "467",
+  "virements_internes": "580",
+  "attente": "471"
+}

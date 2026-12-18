@@ -1,0 +1,11 @@
+{
+  "name": "bleez-skills",
+  "owner": { "name": "Bleez" },
+  "plugins": [
+    {
+      "name": "planity-vers-bleez",
+      "source": "./",
+      "description": "Transforme l'export Excel de la caisse Planity en fichier d'écritures au format FEC à importer dans Bleez."
+    }
+  ]
+}
