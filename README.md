@@ -1,6 +1,6 @@
 # Planity vers Bleez
 
-Un skill pour Claude qui transforme l'export Excel du logiciel de caisse **Planity** en fichier
+Un skill pour Claude et Microsoft 365 Copilot qui transforme l'export Excel du logiciel de caisse **Planity** en fichier
 d'écritures comptables au **format FEC (18 colonnes)**, prêt à importer dans **Bleez**.
 
 ## Ce qu'il fait
@@ -15,7 +15,7 @@ d'écritures comptables au **format FEC (18 colonnes)**, prêt à importer dans 
 Les comptes utilisés par défaut (706, 707, 44571, 53, 5112, 5115…) sont proposés avant la
 génération et peuvent être remplacés par ceux de votre dossier.
 
-## Installation
+## Installation dans Claude
 
 ### En téléchargeant le fichier
 
@@ -38,13 +38,21 @@ Dans Claude Code, une seule commande suffit :
 Dans une organisation Team ou Enterprise, l'ajout d'une marketplace peut être réservé aux
 administrateurs.
 
+## Installation dans Microsoft 365 Copilot
+
+Les skills de Copilot Chat sont réservés aux utilisateurs de Microsoft Copilot (Premium).
+
+1. Téléchargez [`dist/planity-vers-bleez-copilot.zip`](dist/planity-vers-bleez-copilot.zip).
+2. Dans Microsoft 365 Copilot, ouvrez **Plugins**, cliquez sur **Add** puis **Upload**, et
+   choisissez le fichier.
+
 ## Utilisation
 
-Dans une conversation Claude, joignez l'export Excel de Planity et demandez par exemple :
+Dans une conversation Claude ou Copilot, joignez l'export Excel de Planity et demandez par exemple :
 
 > Transforme cet export Planity pour l'importer dans Bleez.
 
-Claude vous propose les comptes, génère le fichier FEC et vous indique les points à vérifier.
+L'assistant vous propose les comptes, génère le fichier FEC et vous indique les points à vérifier.
 
 Dans Bleez : **Comptabilité > Outils > Import comptable**, onglet **Import personnalisable**,
 **Nouveau**, puis le modèle **« 01 - FEC (18 colonnes) à utiliser par défaut »**.
@@ -54,4 +62,4 @@ Dans Bleez : **Comptabilité > Outils > Import comptable**, onglet **Import pers
 - Le fichier produit sert à l'import dans Bleez. Ce n'est pas le FEC légal du dossier.
 - Le choix des comptes reste à valider par votre comptable.
 - Votre export Planity contient des noms de clients : il est traité dans votre conversation
-  Claude et n'est pas envoyé ailleurs par ce skill.
+  et n'est pas envoyé ailleurs par ce skill.
