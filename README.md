@@ -1,6 +1,6 @@
 # Planity vers Bleez
 
-Un skill pour Claude et Microsoft 365 Copilot qui transforme l'export Excel du logiciel de caisse **Planity** en fichier
+Un skill pour Claude, Microsoft 365 Copilot et ChatGPT qui transforme l'export Excel du logiciel de caisse **Planity** en fichier
 d'écritures comptables au **format FEC (18 colonnes)**, prêt à importer dans **Bleez**.
 
 ## Ce qu'il fait
@@ -46,9 +46,18 @@ Les skills de Copilot Chat sont réservés aux utilisateurs de Microsoft Copilot
 2. Dans Microsoft 365 Copilot, ouvrez **Plugins**, cliquez sur **Add** puis **Upload**, et
    choisissez le fichier.
 
+## Installation dans ChatGPT
+
+Les skills de ChatGPT dépendent de votre offre ; ils sont notamment proposés aux offres
+professionnelles (Business, Enterprise, Edu).
+
+1. Téléchargez [`dist/planity-vers-bleez-chatgpt.zip`](dist/planity-vers-bleez-chatgpt.zip).
+2. Dans ChatGPT, ouvrez **Plugins**, onglet **Skills**, cliquez sur **Add** puis
+   **Upload from your computer**, et choisissez le fichier.
+
 ## Utilisation
 
-Dans une conversation Claude ou Copilot, joignez l'export Excel de Planity et demandez par exemple :
+Dans une conversation Claude, Copilot ou ChatGPT, joignez l'export Excel de Planity et demandez par exemple :
 
 > Transforme cet export Planity pour l'importer dans Bleez.
 

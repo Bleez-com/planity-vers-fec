@@ -64,8 +64,8 @@ script met un intitulé usuel (« Prestations de services », « Caisse »…).
 python scripts/planity_vers_bleez.py "<export>.xlsx" -o "<sortie>.txt" [--config comptes.json]
 ```
 
-Le script a besoin du module Python `openpyxl`, déjà présent dans Claude comme dans
-Microsoft 365 Copilot. Ne l'installer (`pip install openpyxl`) que s'il manque et que
+Le script a besoin du module Python `openpyxl`, déjà présent dans Claude, Microsoft 365
+Copilot et ChatGPT. Ne l'installer (`pip install openpyxl`) que s'il manque et que
 l'environnement autorise les installations.
 
 Nommer la sortie d'après la période, par exemple `Planity_2026-09_FEC.txt`.

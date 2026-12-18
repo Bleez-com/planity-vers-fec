@@ -1,7 +1,7 @@
 {
   "name": "planity-vers-bleez",
   "displayName": "Planity vers Bleez",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Transforme l'export Excel de la caisse Planity en fichier d'écritures au format FEC (18 colonnes) à importer dans Bleez.",
   "author": {
     "name": "Bleez"
