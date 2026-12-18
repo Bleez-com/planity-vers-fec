@@ -1,6 +1,9 @@
 {
   "name": "bleez-skills",
-  "owner": { "name": "Bleez" },
+  "description": "Skills Claude publiés par Bleez pour préparer des fichiers à importer dans Bleez.",
+  "owner": {
+    "name": "Bleez"
+  },
   "plugins": [
     {
       "name": "planity-vers-bleez",
